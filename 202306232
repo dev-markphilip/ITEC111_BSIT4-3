@@ -1,0 +1,19 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Student Profile</title>
+</head>
+<body>
+
+    <h1>Zyrus Glenn Tabudlo</h1>
+    <h2>Student Profile</h2>
+
+    <p><b>Student Number:</b> 202306232</p>
+    <p><b>Course:</b> BS Information Technology</p>
+    <p><b>School:</b> Cavite State University</p>
+    <p><b>About Me:</b> I am an IT student interested
+    in web development and programming.</p>
+
+</body>
+</html>
